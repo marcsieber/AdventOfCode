@@ -26,7 +26,7 @@ public class Day03Solution {
         int squares = 0;
         for (int y = 0; y < forest.length; y ++) {
             for (int x = 0; x < forest[y].length; x ++) {
-                /* through rotation the length might be bigger than with -p.x */
+                /* through rotation the length might be bigger than width -p.x */
                 for (int length = 1; length <= forest.length; length++) {
                     for (int rotY = 0; ( ! rotate && rotY == 0) || (rotate && rotY <= forest.length); rotY++) {
                         final List<Point> edges = edgesFor(new Point(x, y), new Point(length, rotY));
